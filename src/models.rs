@@ -3,7 +3,7 @@ use std::collections::HashMap;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct Models {
+pub struct RawResponse {
     pub page_props: PageProps,
     #[serde(rename = "__N_SSG")]
     pub n_ssg: bool,
