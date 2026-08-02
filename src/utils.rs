@@ -35,3 +35,19 @@ where
 
     table
 }
+
+pub fn adjust_gbp(data: &mut [(String, f64, f64, f64)]) {
+    let Some(usd) = data.iter().find(|item| &item.0 == "USD").map(|item| item.1) else {
+        return;
+    };
+    let Some((pos_gbp, gbp)) = data.iter().enumerate().find(|(_, item)| &item.0 == "GBP") else {
+        return;
+    };
+
+    if gbp.1 < usd {
+        let it = &mut data[pos_gbp];
+        it.1 *= usd;
+        it.2 *= usd;
+        it.3 *= usd;
+    }
+}
