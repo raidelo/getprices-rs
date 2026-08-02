@@ -1,6 +1,8 @@
 [package]
 name = "getprices"
 version = "0.1.0"
+description = "Herramienta para obtener los precios de las monedas más usadas en el mercado informal según la plataforma elTOQUE."
+author = ["Raydel <raidelosix@gmail.com>"]
 edition = "2024"
 
 [dependencies]
